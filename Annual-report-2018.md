@@ -42,7 +42,7 @@ The group runs a bi-weekly [https://gu-clasp.github.io/language-and-perception/m
 
 The group also currently offers two PhD courses:
 
-  - Language, Action, and Perception ([https://gul.gu.se/public/courseId/82742/lang-en/publicPage.do](APL), [https://flov.gu.se/digitalAssets/1578/1578779_spr--k--handling-och-perception--7-5-hp.pdf](course plan)), 8.5 hec, organised by Dobnik
+  - Language, Action, and Perception ([https://gul.gu.se/public/courseId/82742/lang-en/publicPage.do](APL), [https://flov.gu.se/digitalAssets/1578/1578779_spr--k--handling-och-perception--7-5-hp.pdf](course plan)), 7.5 hec, organised by Dobnik
   - Representations of Meaning ([https://gul.gu.se/public/courseId/82744/lang-en/publicPage.do](ROM), [https://flov.gu.se/digitalAssets/1578/1578778_representationer-av-spr--klig-betydelse--7-5-hp.pdf](course plan)), 7.5 hec, organised by Dobnik
 
 The courses can be taken by students as (i) individual course, (ii) seminar course with a reading group, (iii) with a corresponding masters course, or a combination of several of all.
